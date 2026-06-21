@@ -1,0 +1,31 @@
+{
+  "name": "boarding-finder-backend",
+  "version": "1.0.0",
+  "description": "Production-ready microservices backend for Boarding Finder",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "npm run test --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "dev:gateway": "npm run dev -w @boarding-finder/api-gateway",
+    "dev:auth": "npm run dev -w @boarding-finder/auth-service",
+    "dev:user": "npm run dev -w @boarding-finder/user-service",
+    "dev:listing": "npm run dev -w @boarding-finder/listing-service",
+    "dev:review": "npm run dev -w @boarding-finder/review-service",
+    "dev:notification": "npm run dev -w @boarding-finder/notification-service"
+  },
+  "devDependencies": {
+    "eslint": "^9.17.0",
+    "@eslint/js": "^9.17.0",
+    "globals": "^15.14.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

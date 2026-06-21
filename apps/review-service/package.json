@@ -1,0 +1,19 @@
+{
+  "name": "@boarding-finder/review-service",
+  "version": "1.0.0",
+  "description": "Review service — ratings and comments for boarding places",
+  "type": "module",
+  "main": "./src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "@boarding-finder/shared": "*",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "mongoose": "^8.9.3"
+  }
+}

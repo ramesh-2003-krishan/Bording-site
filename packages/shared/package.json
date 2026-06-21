@@ -1,0 +1,19 @@
+{
+  "name": "@boarding-finder/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities, middleware, and constants for Boarding Finder services",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  },
+  "peerDependencies": {
+    "express": "^4.21.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@boarding-finder/api-gateway",
+  "version": "1.0.0",
+  "description": "API Gateway — routing, auth, rate limiting, and service proxying",
+  "type": "module",
+  "main": "./src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "@boarding-finder/shared": "*",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "http-proxy-middleware": "^3.0.3"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@boarding-finder/notification-service",
+  "version": "1.0.0",
+  "description": "Notification service — email and inquiry alerts (skeleton)",
+  "type": "module",
+  "main": "./src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "@boarding-finder/shared": "*",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
